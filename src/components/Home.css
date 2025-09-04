@@ -1,0 +1,68 @@
+.notes
+{
+    padding-left: 20%;
+    /* background-color: green; */
+   align-items: center;
+   justify-content: space-around;
+   /* height: 1000px; */
+}
+input
+{
+    width: 70%;
+    margin-right: 5px;
+    margin-top: 5px;
+   border-radius: 20px;
+   border: none;
+   height: 30px;
+   align-content: center;
+   font-weight: bolder;
+   font-size: large;
+}
+button
+{
+    padding: 5px;
+    background-color: aquamarine;
+    border-radius: 20px;
+    border: none;
+    height: 30px;
+    cursor: pointer;
+}
+button:hover
+{
+    border: 2px solid navy;
+}
+button:active
+{
+    background-color: rgb(61, 134, 61);
+    border:2px snow ;
+    color:white;
+}
+
+#root
+{
+   background-color:rgba(42, 86, 95, 0.845); 
+   display: flex;
+   align-content: center;
+   justify-content: center;
+   margin: 0px;
+}
+/* .notesContainer
+{
+   background-color:rgba(42, 86, 95, 0.845); 
+   display: flex;
+   flex-direction: column;
+   align-content: center;
+   justify-content: center;
+   margin: 0px;
+} */
+textarea
+{
+    width: 120%;
+    border: 2px solid lightskyblue;
+    border-radius: 20px;
+    background-color: rgb(91, 77, 77);
+    color: white;
+    font-weight: bold;
+    margin-left: -15%;
+    font-size: larger;
+}
